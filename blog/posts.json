@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "reporting-robot-navigation-ablations",
+    "title": "Reporting Robot Navigation Ablations",
+    "date": "2026-12-03",
+    "summary": "A short protocol for measuring how a crowd-aware cost term changes robot navigation across matched scenarios.",
+    "category": "Technical Notes",
+    "tags": ["robot navigation", "evaluation", "ablations"]
+  }
+]

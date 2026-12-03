@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Research Blog | Minseong Bae</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../blog/blog.css" />
+  <script type="module" src="../blog/blog.js"></script>
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="brand" href="../#about">Minseong Bae</a>
+    <div class="nav-links" aria-label="Primary navigation">
+      <a href="../#about">About</a>
+      <a href="../#publications">Publications</a>
+      <a href="../#projects">Projects</a>
+      <a href="../#experience">Experience</a>
+      <a href="./" aria-current="page">Blog</a>
+      <a href="../#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="page blog-page">
+    <header class="profile-copy">
+      <h1>Research Blog</h1>
+    </header>
+
+    <div class="blog-controls" id="blog-controls" hidden>
+      <label for="search">Search posts
+        <input id="search" type="search" placeholder="Title, summary, or tag" />
+      </label>
+      <label for="category">Category
+        <select id="category">
+          <option value="">All categories</option>
+          <option>Paper Reviews</option>
+          <option>Research Ideas</option>
+          <option>Experiment Logs</option>
+          <option>Technical Notes</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="meta" id="blog-status" role="status">Loading posts…</p>
+    <section id="post-list" aria-label="Posts"></section>
+    <noscript>Enable JavaScript to browse research posts.</noscript>
+  </main>
+</body>
+</html>
